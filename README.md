@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Waving Gradient Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:1E1B4B,100:0F172A&height=230&section=header&text=Kamal%20Kumar%20Chauhan&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=DevOps%20Engineer%20%7C%20Azure%20Cloud%20%26%20DevSecOps%20Architect&descSize=18&descAlignY=60&descColor=00D2FF&animation=twinkling&font=Outfit" alt="Kamal Kumar Chauhan Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:1E1B4B,100:0F172A&height=230&section=header&text=Kamal%20Kumar%20Chauhan&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=DevOps%20Engineer%20%7C%20Azure%20Cloud%20and%20DevSecOps%20Architect&descSize=18&descAlignY=60&descColor=00D2FF&animation=twinkling&font=Outfit" alt="Kamal Kumar Chauhan Banner" />
 
 <!-- Dual Animated Typing SVGs -->
 <a href="https://git.io/typing-svg">
@@ -316,9 +316,7 @@ flowchart TD
 
 <div align="center">
 
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=KamalChauhan1234&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=10&margin-h=10" alt="GitHub Trophies" />
-</a>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KamalChauhan1234&theme=tokyonight" alt="GitHub Profile Activity Details" />
 
 <br/><br/>
 
@@ -328,10 +326,7 @@ flowchart TD
 <br/><br/>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KamalChauhan1234&layout=compact&theme=tokyonight&bg_color=0A1120&title_color=00D2FF&text_color=E2E8F0&border_color=1E293B" height="175" alt="Top Languages" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KamalChauhan1234&theme=tokyo-night&bg_color=0A1120&color=00D2FF&line=A78BFA&point=38BDF8&area=true&hide_border=false" alt="GitHub Activity Graph" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=KamalChauhan1234&theme=tokyonight&utcOffset=5.5" height="175" alt="Productive Time" />
 
 </div>
 
